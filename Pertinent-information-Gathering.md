@@ -56,7 +56,7 @@ Having gone  through several DIY projects on gaming which we can modify it in ou
          
             
 
-sl no:|electrical|sl no:|machanical
+Sl no:|Electrical|Sl no:|Machanical
 -|-|-|-
 1|Aurdino Mega|9|metal/Fiber sheet
 2|battery|10|Nuts and bolts

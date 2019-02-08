@@ -11,9 +11,9 @@ C:-Constraints
 O:- Objectives
 F:-Functions
 
-sl no:|questions|caegory
+Sl no:|Questions|Category
 -|-|-
-1|what is the available maximun budget?|C
+1|what is the available maximum budget?|C
 2|What should be the dimensions of the game machine?|C
 3|Where exactly do you want to you use the machine?|O
 4|What type of experience do you want when you interact with game machine?|O
@@ -25,7 +25,7 @@ sl no:|questions|caegory
 
 **OBSERVATIONS FROM THE LITERATURE SURVEY**
 
-sl no:|observation from survey|requirements
+Sl no:|Observation from survey|Requirements
 -|-|-
 1|Make a machine which can be easily operated by everyone.|The machine should have less human interactions.
 2|Considering the portable and stability of the machine.|Machine weight should not exceed more than 2-3 kg.
@@ -41,7 +41,7 @@ sl no:|observation from survey|requirements
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-Goals|User Friendly|Cost efficieny|Saftey|Entertaining|Total
+Goals|User Friendly|Cost efficiency|Saftey|Entertaining|Total
 -|-|-|-|-|-
 User friendly|***|1|1|0|2
 Cost efficiency|1|***|0|0|1

@@ -7,6 +7,10 @@
 
 **Client: DODDESH MAREBAL**
 
+C:-Constraints
+O:- Objectives
+F:-Functions
+
 sl no:|questions|caegory
 -|-|-
 1|what is the available maximun budget?|C

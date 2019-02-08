@@ -14,14 +14,16 @@ F:-Functions
 Sl no:|Questions|Category
 -|-|-
 1|what is the available maximum budget?|C
-2|What should be the dimensions of the game machine?|C
+2|What should be the dimensions of the game machine?|O
 3|Where exactly do you want to you use the machine?|O
 4|What type of experience do you want when you interact with game machine?|O
 5|Weather the machine should be portable ?|O
-6|What category of age group will  interact with it?|O
+6|What category of age group will  interact with it?|C
 7|Do you want a single player game or multiplayer?|F
 8|How do you want the machine to interact?|F
 9|Do you want any kind of notifications for start and end of game ?|F
+10|whether the device should be portable?|O
+11|what should be the weight of the machine?|C
 
 **OBSERVATIONS FROM THE LITERATURE SURVEY**
 
@@ -34,8 +36,8 @@ Sl no:|Observation from survey|Requirements
 
 **1.1- OBJECTIVES:**
 
-1.	The machine should be safe and easy to use.
-2.	Machine must be affordable.
+1.	The machine should be user friendly.
+2.	Machine must be cost efficient.
 3.	Machine must be entertaining.
 4.	Machine must be user friendly and convenient.
 
@@ -61,14 +63,14 @@ Design a user friendly, entertaining gaming machine which is exciting ,affordabl
 
 **IDENTIFY CONSTRAINTS**
 
-1.	Maximum dimensions should be 90* 90* 20 cm^3
+1.	Maximum dimensions should be 90cm* 90cm* 20cm=lbh
 2.	Weight of the machine must not exceed more than 3-4 kg.
 3.	Cost of the machine should not exceed Rs.4000.
-4.	Must be made suitable to play for age of 7 years or above.
+4.	Must be made suitable to play for age of 7 years to 12.
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a game machine which is user friendly, cost efficient , safe to use, exciting & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable to play for age of more than 7 years.
+Design a game machine which is user friendly, cost efficient , exciting & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group who lie in between 7 to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 

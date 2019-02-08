@@ -139,6 +139,43 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 •	It can be also used to collect the wastes/debris from the lake and store in the container.
 
 
+5.Direct solutions available:
+
+These are the following gaming platforms solutions through one can find entertainment:
+
+**1.	Games in malls:**
+
+Tons of games are available   for entertainment purposes in a mall. It is one of the major solutions. one can play different types of games in a day and still not be bored and one can find people of different age groups in gaming zone of malls.
+
+![Games In Malls]( https://o794seclxk3k88av45t66i12-wpengine.netdna-ssl.com/wp-content/uploads/2016/02/Playtime-meets-shopping-in-Chinas-mall.jpg)
+
+**2.Arcade games:**
+An arcade game is a game machine typically found in public places like malls, restaurants and amusement arcades, and is usually coin operated. Arcade games are usually video games, pinball machines or electromechanical games. The late 1970s through the 1980s was the golden age of the arcade games.
+
+![Arcade Games](https://jilliansboston.com/wp-content/uploads/2016/04/lucky-strike-social-122-960x450.jpg)
+
+
+**3.Video games:**
+
+A video game is an electronic game that involves interaction with a user interface to generate visual feedback on a two- or three-dimensional video display device such as a TV screen, virtual reality headset or computer monitor. Since the 1980s, video games have become an increasingly important part of the entertainment industry, and whether they are also a form of art is a matter of dispute.The craze for video games among youngsters is never ending.
+
+![Video Games](https://www1.cbn.com/sites/default/files/styles/video_ratio_16_9/public/media/slider/images/kidvideogames_hdv.jpg?itok=Bt9SYOnP)
+
+
+**6.Cost estimation for the existing solution:**
+
+
+The cost of existing solutions such as
+1.	Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
+
+
+https://www.amazon.in/Docooler-Cabinet-Portable-Electronic-Handheld/dp/B07BFR3DVM?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwE_k_&gclid=CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwEVideo games like Xbox,Playstation and nintendo starts from Rs.20000 .
+
+
+https://www.amazon.in/video-games/b?ie=UTF8&node=976460031
+
+
+
 
 
 

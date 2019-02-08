@@ -7,6 +7,7 @@
 
 **Client: DODDESH MAREBAL**
 Sl.n|Questions|Category
+-|-|-
 1|What is the  available maximum budget?|CONSTRAINT
 2|What should be the dimensions of the game machine?|CONSTRAINT
 3|Where exactly do you want to you use the machine?|OBJECTIVE

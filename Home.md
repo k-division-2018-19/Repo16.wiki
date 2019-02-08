@@ -169,7 +169,9 @@ The cost of existing solutions such as
 1.	Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
 
 
-https://www.amazon.in/Docooler-Cabinet-Portable-Electronic-Handheld/dp/B07BFR3DVM?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwE_k_&gclid=CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwEVideo games like Xbox,Playstation and nintendo starts from Rs.20000 .
+https://www.amazon.in/Docooler-Cabinet-Portable-Electronic-Handheld/dp/B07BFR3DVM?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwE_k_&gclid=CjwKCAiAy-_iBRAaEiwAYhSlAzGzneyP1KNMuogW2Pw0ww75F1VU4ACluteQxi1_1TaeRgXZB1vcfBoCh1IQAvD_BwE
+
+Video games like Xbox,Playstation and nintendo starts from Rs.20000 .
 
 
 https://www.amazon.in/video-games/b?ie=UTF8&node=976460031

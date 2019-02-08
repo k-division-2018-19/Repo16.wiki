@@ -72,22 +72,21 @@ sl no:|electrical|sl no:|machanical
 
 •	It consists of both a physical programmable circuit board (often referred to as a microcontroller) and a piece of software,that runs on your computer, used to write and upload computer code to the physical board. 
 
-•	IMAGE ADDRESS: https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg
+•	 ![Aurdino ](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
 
 
 ****2. Battery:****
 
 •	An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smart phones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. 
 
-•	IMAGE ADDRESS: https://images-na.ssl-images-amazon.com/images/I/71oFOpFwoOL._SX425_.jpg
+•	![Battery](https://images-na.ssl-images-amazon.com/images/I/71oFOpFwoOL._SX425_.jpg)
 
 
 **3. Actuators:**
 
 •	An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system, for example by opening a valve. In simple terms, it is a "mover".
 
-•	IMAGE ADDRESS: https://www.bosch-mobility-solutions.com/media/global/products-and-services/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/transmission-technology/engine-compartment-actuator/engine-compartment-actuator_thumbnail.jpg
-
+•	 ![Actuator](https://www.bosch-mobility-solutions.com/media/global/products-and-services/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/transmission-technology/engine-compartment-actuator/engine-compartment-actuator_thumbnail.jpg)
 
 **4. DC Motors:**
 

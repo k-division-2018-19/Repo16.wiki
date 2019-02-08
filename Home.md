@@ -46,10 +46,11 @@ Having gone  through several DIY projects on gaming which we can modify it in ou
 
 
 4.	Build an Arcade Machine-https://www.instructables.com/id/How-to-build-an-Arcade-Machine/
-                ![Arcade Game Machine](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuBITdlkT5hTAae3LKG3UH-    6V_c2K_L4lcPxsf59AdHoxqXGMA)
+                
 
 
 5.	Table top gaming die-https://www.instructables.com/id/Tabletop-Gaming-Master-Die/
+         
             
 
 sl no:|electrical|sl no:|machanical

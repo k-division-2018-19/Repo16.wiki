@@ -22,16 +22,19 @@ A video game is an electronic game that involves interaction with a user interfa
 ![Video games](https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/02/09/13/st.jpg?w968h681)
 
 **2.Arcade Game Machine:**
+
 An arcade game or coin-op is a coin-operated entertainment machine typically installed in public businesses such as restaurants, bars and amusement arcades. While exact dates are debated, the golden age of arcade video games is usually defined as a period beginning sometime in the late 1970s and ending sometime in the mid-1980s. Excluding a brief resurgence in the early 1990s, the arcade industry subsequently declined in the Western hemisphere as competing home video game consoles such as the Nintendo Entertainment System, Sony PlayStation and Microsoft Xbox increased in their graphics and game-play capability and decreased in cost. 
 
 ![Arcade Game Machine](https://www.ceros.com/originals/wp-content/uploads/2016/10/ArcadeGamesStoryConstraints.jpg)
 
 **3.Virtual Reality Games:**
+
 Virtual reality gaming is the application of a three-dimensional (3-D) artificial environment to computer games. Virtual reality environments are created with VR software and presented to the user in such a way that they supersede the real-world environment, creating suspension of disbelief and helping the user experience the VR  environment as real 
 
 ![Virtual Reality Games](https://fortunedotcom.files.wordpress.com/2016/11/gettyimages-618400130.jpg)
 
 **3.DIY Projects:**
+
 Having gone  through several DIY projects on gaming which we can modify it in our own way.
 
 1.	 Wireless joystick gaming - https://www.instructables.com/id/DIY-Wireless-Joystick-Wireless-Gaming/

@@ -182,6 +182,7 @@ A video game is an electronic game that involves interaction with a user interfa
 
 
 The cost of existing solutions such as
+
 1.	Arcade game machine starts from Rs.2000. On an average it costs Rs.3000 .
 
 

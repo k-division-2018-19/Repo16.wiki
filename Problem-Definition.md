@@ -35,5 +35,50 @@ sl no:|observation from survey|requirements
 3.	Machine must be entertaining.
 4.	Machine must be user friendly and convenient.
 
+**1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
+
+Goals|User Friendly|Cost efficieny|Saftey|Entertaining|Total
+-|-|-|-|-|-
+User friendly|***|1|1|0|2
+Cost efficiency|1|***|0|0|1
+Safety|0|1|***|0|1
+Entertaining|1|0|1|***|2
+
+**Rank of objectives in decreasing order :-**
+
+1.	User friendly.
+2.	Entertaining.
+3.	Cost efficiency.
+4.	Safe.
+
+**PROBLEM DEFINITION (Based on objective)1.1:**
+
+Design a user friendly, entertaining gaming machine which is exciting ,affordable and safe to use.
+
+**IDENTIFY CONSTRAINTS**
+
+1.	Maximum dimensions should be 90* 90* 20 cm^3
+2.	Weight of the machine must not exceed more than 3-4 kg.
+3.	Cost of the machine should not exceed Rs.4000.
+4.	Must be made suitable to play for age of 7 years or above.
+
+**PROBLEM DEFINITION VERSION 1.2:**
+
+Design a game machine which is user friendly, cost efficient , safe to use, exciting & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable to play for age of more than 7 years.
+
+**ESTABLISHING FUNCTIONS:**
+
+1.	The machine should work on its own with the external power supply provided.
+2.	It should be portable and should sense the lights.
+3.	It should be able to  notify the process by sounds or by any other means.
+4.	The machine should be able to sense the commands sent through arduino and other electronic devices.
+
+**PROBLEM DEFINITION VERSION 1.3:**
+
+1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 3-4 kg . The machine should be able to sense the commands given to it through arduino and other electronic devices. It should be able to run on the external power supply. The machine should be movable and it should be able to sense signals and notify the gaming process by producing sounds or any other means.
+
+
+
+
 
 

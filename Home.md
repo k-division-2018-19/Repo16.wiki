@@ -111,7 +111,7 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 **7. Sensors:**
 
 •	Sensor is a device, module, or subsystem whose purpose is to detect events or changes in its environment and send the information to other electronics, frequently a computer processor. A sensor is always used with other electronics. 
-•	IMAGE ADDRESS: http://www.edgefx.in/wp-content/uploads/2014/09/9-5-2014-12-47-31-PM2.jpg
+•	 ![Sensors](http://www.edgefx.in/wp-content/uploads/2014/09/9-5-2014-12-47-31-PM2.jpg)
 
 **Mechanical components:-**
 

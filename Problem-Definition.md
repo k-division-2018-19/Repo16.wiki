@@ -51,11 +51,11 @@ sl no:|Answers
 
 **1.1- OBJECTIVES:**
 
-1.	The machine should be user friendly.
-2.	Machine must be entertaining & easy to assemble.
-3.	Machine must be portable.
-4.      Machine be suitable for children play.
-5.      Machine should be able to play Virtual Games.
+1. The machine should be user friendly.
+2. Machine must be entertaining & easy to assemble.
+3. Machine must be portable.
+4. Machine be suitable for children play.
+5. Machine should be able to play Virtual Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 

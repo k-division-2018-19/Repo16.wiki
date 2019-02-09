@@ -28,7 +28,8 @@ Sl no:|Questions|Category
 13|How do you want to feed the input?|F
 
 
-**Answers from the client**
+
+**Answers from the client:**
 
 sl no:|Answers
 -|-

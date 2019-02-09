@@ -14,16 +14,20 @@ F:-Functions
 Sl no:|Questions|Category
 -|-|-
 1|what is the available maximum budget?|C
-2|What should be the dimensions of the game machine?|O
+2|What should be the dimensions of the game machine?|C
 3|Where exactly do you want to you use the machine?|O
 4|What type of experience do you want when you interact with game machine?|O
 5|Weather the machine should be portable ?|O
 6|What category of age group will  interact with it?|C
 7|Do you want a single player game or multiplayer?|F
-8|How do you want the machine to interact?|F
+8|Do you want display panel?|F
 9|Do you want any kind of notifications for start and end of game ?|F
 10|whether the device should be portable?|O
 11|what should be the weight of the machine?|C
+12|What kind of gaming would you prefer?|O
+13|HOw do you want to feed the input?|F
+14|How should be the construction of the machine?|O
+
 
 **OBSERVATIONS FROM THE LITERATURE SURVEY**
 

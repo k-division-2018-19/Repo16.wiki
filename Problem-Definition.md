@@ -22,11 +22,11 @@ Sl no:|Questions|Category
 7|Do you want a single player game or multiplayer?|F
 8|Do you want display panel?|F
 9|Do you want any kind of notifications for start and end of game ?|F
-10|whether the device should be portable?|O
+10|What kind of gaming would you prefer?|O
 11|what should be the weight of the machine?|C
-12|What kind of gaming would you prefer?|O
-13|HOw do you want to feed the input?|F
-14|How should be the construction of the machine?|O
+12|How should be the construction of the machine?|O
+13|How do you want to feed the input?|F
+
 
 **Answers from the client**
 
@@ -40,6 +40,11 @@ sl no:|Answers
 6|Age group of 7-12 yrs
 7|Multiplier is recommended
 8|Yes, display is required
+9|Notification is preferred
+10|Virtual gaming
+11|3-4 kg
+12|Rigid and easy to assembly
+13|Signals should be fed by electrical pluses , visually,sound
 
 
 

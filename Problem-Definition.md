@@ -33,7 +33,7 @@ Sl no:|Questions|Category
 sl no:|Answers
 -|-
 1|Maximum budget is 4000 Rs
-2|90cm-90cm-20cm(lXbXh)
+2|90cm-90cm-20cm(l X b X h)
 3|Suitable for Children play
 4|Machine should be user friendly
 5|Yes it must be portable

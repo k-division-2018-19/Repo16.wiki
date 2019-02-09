@@ -59,23 +59,24 @@ sl no:|Answers
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-Goals|User Friendly|Cost efficiency|Saftey|Entertaining|Total
--|-|-|-|-|-
-User friendly|***|1|1|0|2
-Cost efficiency|1|***|0|0|1
-Safety|0|1|***|0|1
-Entertaining|1|0|1|***|2
+Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|Virtual gaming|Total
+-|-|-|-|-|-|-
+User friendly|***|1|0|0|0|1
+portable|0|***|0|0|0|0
+Suitable for children play|1|1|***|0|0|2
+Entertaining & easy to assemle|1|1|1|***|0|3
+Virtual gaming|1|1|1|1|***|4
 
 **Rank of objectives in decreasing order :-**
 
-1.	User friendly.
-2.	Entertaining.
-3.	Cost efficiency.
-4.	Safe.
+1.	Virtual gaming.
+2.	Entertaining & easy to assemble.
+3.	Suitable for children play.
+4.	User friendly.
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a user friendly, entertaining gaming machine which is exciting ,affordable and safe to use.
+Design a Virtual gaming machine, entertaining gaming machine which is exciting ,affordable and safe to use.
 
 **IDENTIFY CONSTRAINTS**
 

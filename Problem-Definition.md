@@ -76,7 +76,7 @@ Visual gaming|1|1|1|1|***|4
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a Visual gaming machine, entertaining gaming machine which is exciting ,affordable and safe to use.
+Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface.
 
 **IDENTIFY CONSTRAINTS**
 
@@ -87,18 +87,18 @@ Design a Visual gaming machine, entertaining gaming machine which is exciting ,a
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a game machine which is user friendly, cost efficient , exciting & entertaining. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group who lie in between 7 to 12 years.
+Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group  7 to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 
-1.	The machine should work on its own with the external power supply provided.
-2.	It should be portable and should sense the lights.
-3.	It should be able to  notify the process by sounds or by any other means.
-4.	The machine should be able to sense the commands sent through arduino and other electronic devices.
+1.	The machine should support single and multiplayer gaming.
+2.	The machine should have display panel.
+3.	It should be able to  notify the start and end of the process by buzzer or other alarms.
+4.	The machine should be able to take Signals should be fed by electrical pluses.
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a gaming machine ,which is exciting ,user friendly ,cost efficient and entertaining . Cost of the machine should not exceed more than Rs 4000.& it should not weigh more 3-4 kg . The machine should be able to sense the commands given to it through arduino and other electronic devices. It should be able to run on the external power supply. The machine should be movable and it should be able to sense signals and notify the gaming process by producing sounds or any other means.
+1.	Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group of 7 to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms, it should be able to take Signals  fed by electrical pulses.
 
 
 

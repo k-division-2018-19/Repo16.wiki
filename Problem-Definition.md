@@ -28,6 +28,20 @@ Sl no:|Questions|Category
 13|HOw do you want to feed the input?|F
 14|How should be the construction of the machine?|O
 
+**Answers from the client**
+sl no:|Answers
+-|-
+1|Maximum budget is 4000 Rs
+2|90cm-90cm-20cm(lXbXh)
+3|Suitable for Children play
+4|Machine should be user friendly
+5|Yes it must be portable
+6|Age group of 7-12 yrs
+7|Multiplier is recommended
+8|Yes, display is required
+
+
+
 
 **OBSERVATIONS FROM THE LITERATURE SURVEY**
 

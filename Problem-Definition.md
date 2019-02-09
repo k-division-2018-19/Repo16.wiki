@@ -41,7 +41,7 @@ sl no:|Answers
 7|Multiplier is recommended
 8|Yes, display is required
 9|Notification is preferred
-10|Virtual gaming
+10|Visual gaming
 11|3-4 kg
 12|Rigid and easy to assembly
 13|Signals should be fed by electrical pluses , visually,sound
@@ -55,28 +55,28 @@ sl no:|Answers
 2. Machine must be entertaining & easy to assemble.
 3. Machine must be portable.
 4. Machine be suitable for children play.
-5. Machine should be able to play Virtual Games.
+5. Machine should be able to play Visual Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|Virtual gaming|Total
+Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|Visual gaming|Total
 -|-|-|-|-|-|-
 User friendly|***|1|0|0|0|1
 portable|0|***|0|0|0|0
 Suitable for children play|1|1|***|0|0|2
 Entertaining & easy to assemle|1|1|1|***|0|3
-Virtual gaming|1|1|1|1|***|4
+Visual gaming|1|1|1|1|***|4
 
 **Rank of objectives in decreasing order :-**
 
-1.	Virtual gaming.
+1.	Visual gaming.
 2.	Entertaining & easy to assemble.
 3.	Suitable for children play.
 4.	User friendly.
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a Virtual gaming machine, entertaining gaming machine which is exciting ,affordable and safe to use.
+Design a Visual gaming machine, entertaining gaming machine which is exciting ,affordable and safe to use.
 
 **IDENTIFY CONSTRAINTS**
 

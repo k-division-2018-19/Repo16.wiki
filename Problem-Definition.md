@@ -49,21 +49,13 @@ sl no:|Answers
 
 
 
-**OBSERVATIONS FROM THE LITERATURE SURVEY**
-
-Sl no:|Observation from survey|Requirements
--|-|-
-1|Make a machine which can be easily operated by everyone.|The machine should have less human interactions.
-2|Considering the portable and stability of the machine.|Machine weight should not exceed more than 2-3 kg.
-3|Looking at  the price of  the alternate products available in the markets ,online marts and the feature's available|Cost of the machine should not exceed 4000 rupees.
-4|Based on time and use of the machine|The machine should be fast and it must provide the option of multiplayer.
-
 **1.1- OBJECTIVES:**
 
 1.	The machine should be user friendly.
-2.	Machine must be cost efficient.
-3.	Machine must be entertaining.
-4.	Machine must be user friendly and convenient.
+2.	Machine must be entertaining & easy to assemble.
+3.	Machine must be portable.
+4.      Machine be suitable for children play.
+5.      Machine should be able to play Virtual Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 

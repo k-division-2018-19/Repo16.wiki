@@ -42,7 +42,7 @@ sl no:|Answers
 7|Multiplier is recommended
 8|Yes, display is required
 9|Notification is preferred
-10|Visual gaming
+10|Mechanical gaming
 11|3-4 kg
 12|Rigid and easy to assembly
 13|Signals should be fed by electrical pluses , visually,sound
@@ -56,28 +56,28 @@ sl no:|Answers
 2. Machine must be entertaining & easy to assemble.
 3. Machine must be portable.
 4. Machine be suitable for children play.
-5. Machine should be able to play Visual Games.
+5. Machine should be able to play Mechanical Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|Visual gaming|Total
+Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|mechanical gaming|Total
 -|-|-|-|-|-|-
 User friendly|***|1|0|0|0|1
 portable|0|***|0|0|0|0
 Suitable for children play|1|1|***|0|0|2
 Entertaining & easy to assemle|1|1|1|***|0|3
-Visual gaming|1|1|1|1|***|4
+mechanical gaming|1|1|1|1|***|4
 
 **Rank of objectives in decreasing order :-**
 
-1.	Visual gaming.
+1.	Mechanical gaming.
 2.	Entertaining & easy to assemble.
 3.	Suitable for children play.
 4.	User friendly.
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface.
+Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface.
 
 **IDENTIFY CONSTRAINTS**
 
@@ -88,7 +88,7 @@ Design a Visual gaming machine which is  entertaining as  well as easy to assemb
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group  7 to 12 years.
+Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group  7 to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 
@@ -99,7 +99,7 @@ Design a Visual gaming machine which is  entertaining as  well as easy to assemb
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a Visual gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group of 7 to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms, it should be able to take Signals  fed by electrical pulses.
+1.	Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group of 7 to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms, it should be able to take Signals  fed by electrical pulses.
 
 
 

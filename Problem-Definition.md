@@ -15,15 +15,15 @@ Sl no:|Questions|Category
 -|-|-
 1|what is the available maximum budget?|C
 2|What should be the dimensions of the game machine?|C
-3|Where exactly do you want to you use the machine?|O
-4|What type of experience do you want when you interact with game machine?|O
-5|Weather the machine should be portable ?|O
+3|What purpose  you want to you use the machine?|O
+4|What kind of experience do you want when you interact with game machine?|O
+5|Should the machine should be portable ?|O
 6|What category of age group will  interact with it?|C
 7|Do you want a single player game or multiplayer?|F
-8|Do you want display panel?|F
-9|Do you want any kind of notifications for start and end of game ?|F
+8|Do you want the display panel?|F
+9|Do you want any kind of notifications for the start and end of game ?|F
 10|What kind of gaming would you prefer?|O
-11|what should be the weight of the machine?|C
+11|What should be the weight of the machine?|C
 12|How should be the construction of the machine?|O
 13|How do you want to feed the input?|F
 
@@ -37,7 +37,7 @@ sl no:|Answers
 2|90cm-90cm-20cm(l X b X h)
 3|Suitable for Children play
 4|Machine should be user friendly
-5|Yes it must be portable
+5|Yes it should be portable
 6|Age group of 7-12 yrs
 7|Multiplier is recommended
 8|Yes, display is required
@@ -55,7 +55,7 @@ sl no:|Answers
 1. The machine should be user friendly.
 2. Machine must be entertaining & easy to assemble.
 3. Machine must be portable.
-4. Machine be suitable for children play.
+4. Machine should be suitable for children play.
 5. Machine should be able to play Mechanical Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
@@ -77,29 +77,29 @@ mechanical gaming|1|1|1|1|***|4
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface.
+Design a Mechanical gaming machine which is  entertaining,easy to assemble, and suitable for children play with user friendly interface.
 
 **IDENTIFY CONSTRAINTS**
 
 1.	Maximum dimensions should be 90cm* 90cm* 20cm=lbh
-2.	Weight of the machine must not exceed more than 3-4 kg.
+2.	Weight of the machine should not exceed more than 3-4 kg.
 3.	Cost of the machine should not exceed Rs.4000.
-4.	Must be made suitable to play for age of 7 years to 12.
+4.	Must be made suitable to play form the age of 7 years to 12 years.
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group  7 to 12 years.
+Design a Mechanical gaming machine which is  entertaining , easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable form the age group of 7 years to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 
 1.	The machine should support single and multiplayer gaming.
 2.	The machine should have display panel.
-3.	It should be able to  notify the start and end of the process by buzzer or other alarms.
-4.	The machine should be able to take Signals should be fed by electrical pluses.
+3.	It should be able to  notify the start and end of the process by a buzzer or other alarms.
+4.	The machine must be able to take Signals which is fed by electrical pluses.
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a Mechanical gaming machine which is  entertaining as  well as easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group of 7 to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms, it should be able to take Signals  fed by electrical pulses.
+1.	Design a Mechanical gaming machine which is  entertaining , easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms.It should be able to take Signals which is fed by electrical pulses.
 
 
 

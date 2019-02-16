@@ -3,9 +3,9 @@
 
 **Introduction:**
 
-A game machine is an entertainment machine typically installed in public places such as restaurants, bars and amusement arcades. Most game machines are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. 
+A game machine is an entertainment machine typically installed in public places such as restaurants, malls, bars and amusement arcades. Most game machines are video games, pinball machines, electro-mechanical games, redemption games or merchandisers. 
 
-Gaming machine in British is a machine which individuals can use to gamble or to play games of chance to win money, often by inserting coins into a slot on the machine.
+Gaming machine in British is a machine which individuals can use to gamble or to play games of chance to win money, often by inserting coins into the slot of the machine.
 
 **1. Sources:**
 

@@ -26,6 +26,11 @@ Sl no:|Questions|Answers|Category
 11|What should be the weight of the machine?|3-4 kg|C
 12|How should be the construction of the machine?|Rigid and easy to assembly|O
 13|How do you want to feed the input?|Signals should be fed by electrical pluses , visually,sound|F
+14|Machine should be movable with desired speed and should produce laser to hit the target.|F
+15|Target should produce sound when it is hit by the laser(Machine).|F
+16|Machine should be capable of producing laser in order hit the target.|F
+17|Machine should be capable to give score at the end of game|F
+
 
 
 **1.1- OBJECTIVES:**
@@ -74,10 +79,15 @@ Design a Mechanical gaming machine which is  entertaining , easy to assemble, an
 2.	The machine should have display panel.
 3.	It should be able to  notify the start and end of the process by a buzzer or other alarms.
 4.	The machine must be able to take Signals which is fed by electrical pluses.
+5.      Target should produce sound when it is hit by the laser(Machine).
+6.      Machine should be capable of producing laser in order hit the target.
+7.      Machine should be capable to give score at the end of game.
+8.      Machine should be movable with desired speed and should produce laser to hit the target
+
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a Mechanical gaming machine which is  entertaining , easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end of the  process by buzzer or other alarms.It should be able to take Signals which is fed by electrical pulses.
+1.	Design a Mechanical gaming machine which is  entertaining , easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have display panel, should be able to notify the start and end , and even when target is hit by the laser , by buzzer or other alarms.It should be able to take Signals which is fed by electrical pulses.Machine should produce laser to hit the target and also a feedback loop must be established to calculate the score.
 
 
 

@@ -26,7 +26,7 @@ Sl no:|Questions|Answers|Category
 11|What should be the weight of the machine?|3-4 kg|C
 12|How should be the construction of the machine?|Rigid and easy to assembly|O
 13|How do you want to feed the input?|Signals should be fed by electrical pluses , visually,sound|F
-14|Machine should be movable with desired speed and should produce laser to hit the target.|F
+14|How should the machine respond |Machine should move  with desired speed and should produce laser to hit the target.|F
 15|Target should produce sound when it is hit by the laser(Machine).|F
 16|Machine should be capable of producing laser in order hit the target.|F
 17|Machine should be capable to give score at the end of game|F
@@ -82,7 +82,7 @@ Design a Mechanical gaming machine which is  entertaining , easy to assemble, an
 5.      Target should produce sound when it is hit by the laser(Machine).
 6.      Machine should be capable of producing laser in order hit the target.
 7.      Machine should be capable to give score at the end of game.
-8.      Machine should be movable with desired speed and should produce laser to hit the target
+8.      Machine should be movable with desired speed and should produce laser to hit the target.
 
 
 **PROBLEM DEFINITION VERSION 1.3:**

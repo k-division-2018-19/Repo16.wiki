@@ -75,14 +75,14 @@ Design a Mechanical gaming machine which is  entertaining , easy to assemble, an
 
 **ESTABLISHING FUNCTIONS:**
 
-1.The machine should support single and multiplayer gaming.
-2.The machine should have display panel.
-3.It should be able to  notify the start and end of the process by a buzzer or other alarms.
-4.The machine must be able to take Signals which is fed by electrical pluses.
-5.Target should produce sound when it is hit by the laser(Machine).
-6.Machine should be capable of producing laser in order hit the target.
-7.Machine should be capable to give score at the end of game.
-8.Machine should be movable with desired speed and should produce laser to hit the target.
+1. The machine should support single and multiplayer gaming.
+2. The machine should have display panel.
+3. It should be able to  notify the start and end of the process by a buzzer or other alarms.
+4. The machine must be able to take Signals which is fed by electrical pluses.
+5. Target should produce sound when it is hit by the laser(Machine).
+6. Machine should be capable of producing laser in order hit the target.
+7. Machine should be capable to give score at the end of game.
+8. Machine should be movable with desired speed and should produce laser to hit the target.
 
 
 **PROBLEM DEFINITION VERSION 1.3:**

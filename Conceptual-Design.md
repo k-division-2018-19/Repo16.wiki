@@ -22,4 +22,13 @@ Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 
 
+**Morphological Chart**
+
+Function|Mean 1|Mean 2|Mean 3|Mean 4
+-|-|-|-|-
+Motion|Wheels|Belt Drives|chain Drives|Gear drives
+sensing|photo diodes|IR sensors|US sensors|photovoltaic cells 
+Notification|Buzzer|vibration|Lights|Notification sounds
+Display|Audio|LED displays|Matrix display|Digitally
+
 

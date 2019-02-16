@@ -26,10 +26,9 @@ Sl no:|Questions|Answers|Category
 11|What should be the weight of the machine?|3-4 kg|C
 12|How should be the construction of the machine?|Rigid and easy to assembly|O
 13|How do you want to feed the input?|Signals should be fed by electrical pluses , visually,sound|F
-14|How should the machine respond |Machine should move  with desired speed and should produce laser to hit the target.|F
-15|Target should produce sound when it is hit by the laser(Machine).|F
-16|Machine should be capable of producing laser in order hit the target.|F
-17|Machine should be capable to give score at the end of game|F
+14|What are the specifications needed for the machine?|Machine should be movable with desired speed and should produce laser to hit the target.|F
+15|Any type of notification needed when the target is achieved?|Target should produce sound when it is hit by the laser(Machine) and should be capable to give score at the end of game|F
+
 
 
 
@@ -48,7 +47,7 @@ Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to a
 User friendly|***|1|0|0|0|1
 portable|0|***|0|0|0|0
 Suitable for children play|1|1|***|0|0|2
-Entertaining & easy to assemle|1|1|1|***|0|3
+Entertaining & easy to assemble|1|1|1|***|0|3
 mechanical gaming|1|1|1|1|***|4
 
 **Rank of objectives in decreasing order :-**
@@ -75,14 +74,14 @@ Design a Mechanical gaming machine which is  entertaining , easy to assemble, an
 
 **ESTABLISHING FUNCTIONS:**
 
-1. The machine should support single and multiplayer gaming.
-2. The machine should have display panel.
-3. It should be able to  notify the start and end of the process by a buzzer or other alarms.
-4. The machine must be able to take Signals which is fed by electrical pluses.
-5. Target should produce sound when it is hit by the laser(Machine).
-6. Machine should be capable of producing laser in order hit the target.
-7. Machine should be capable to give score at the end of game.
-8. Machine should be movable with desired speed.
+1.	The machine should support single and multiplayer gaming.
+2.	The machine should have display panel.
+3.	It should be able to  notify the start and end of the process by a buzzer or other alarms.
+4.	The machine must be able to take Signals which is fed by electrical pluses.
+5.      Target should produce sound when it is hit by the laser(Machine).
+6.      Machine should be capable of producing laser in order hit the target.
+7.      Machine should be capable to give score at the end of game.
+8.      Machine should be movable with desired speed and should produce laser to hit the target
 
 
 **PROBLEM DEFINITION VERSION 1.3:**

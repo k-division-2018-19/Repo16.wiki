@@ -22,6 +22,19 @@ Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Morphological Chart**
 
 Function|Mean 1|Mean 2|Mean 3|Mean 4

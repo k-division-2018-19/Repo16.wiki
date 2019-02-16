@@ -21,6 +21,16 @@ Sensing|Info|Response from machine
 Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 
+****User And Machine Interaction****
+
+**Motion**
+
+User|system function
+-|-
+Provide external supply|Start game with notifications and guidelines
+Aim the targets|Should produce laser and should move in desired direction with a particular speed
+
+
 
 
 

@@ -11,43 +11,21 @@ C:-Constraints
 O:- Objectives
 F:-Functions
 
-Sl no:|Questions|Category
--|-|-
-1|what is the available maximum budget?|C
-2|What should be the dimensions of the game machine?|C
-3|What purpose  you want to you use the machine?|O
-4|What kind of experience do you want when you interact with game machine?|O
-5|Should the machine should be portable ?|O
-6|What category of age group will  interact with it?|C
-7|Do you want a single player game or multiplayer?|F
-8|Do you want the display panel?|F
-9|Do you want any kind of notifications for the start and end of game ?|F
-10|What kind of gaming would you prefer?|O
-11|What should be the weight of the machine?|C
-12|How should be the construction of the machine?|O
-13|How do you want to feed the input?|F
-
-
-
-**Answers from the client:**
-
-sl no:|Answers
--|-
-1|Maximum budget is 4000 Rs
-2|90cm-90cm-20cm(l X b X h)
-3|Suitable for Children play
-4|Machine should be user friendly
-5|Yes it should be portable
-6|Age group of 7-12 yrs
-7|Multiplier is recommended
-8|Yes, display is required
-9|Notification is preferred
-10|Mechanical gaming
-11|3-4 kg
-12|Rigid and easy to assembly
-13|Signals should be fed by electrical pluses , visually,sound
-
-
+Sl no:|Questions|Answers|Category
+-|-|-|-
+1|what is the available maximum budget?|Maximum budget is 4000 Rs|C
+2|What should be the dimensions of the game machine?|90cm-90cm-20cm(l X b X h)|C
+3|What purpose  you want to you use the machine?|Suitable for Children play|O
+4|What kind of experience do you want when you interact with game machine?|Machine should be user friendly|O
+5|Should the machine should be portable ?|Yes it should be portable|O
+6|What category of age group will  interact with it?|Age group of 7-12 yrs|C
+7|Do you want a single player game or multiplayer?|Multiplier is recommended|F
+8|Do you want the display panel?|Yes, display is required|F
+9|Do you want any kind of notifications for the start and end of game ?|Notification is preferred|F
+10|What kind of gaming would you prefer?|Mechanical gaming|O
+11|What should be the weight of the machine?|3-4 kg|C
+12|How should be the construction of the machine?|Rigid and easy to assembly|O
+13|How do you want to feed the input?|Signals should be fed by electrical pluses , visually,sound|F
 
 
 **1.1- OBJECTIVES:**

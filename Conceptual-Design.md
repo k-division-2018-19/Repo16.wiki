@@ -22,9 +22,9 @@ Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 
 
-**Black box Representation**
+**Black Box Representation**
 
-![black box representation](file:///C:/Users/pc/Desktop/EDITED.png)
+![black box](https://i.ibb.co/FHq1St8/EDITED.png)
 
 ****User And Machine Interaction****
 

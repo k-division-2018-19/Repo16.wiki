@@ -21,6 +21,11 @@ Sensing|Laser|The target must produce alarm and have a count of score
 Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 
+
+**Black box Representation**
+
+![black box representation](file:///C:/Users/pc/Desktop/EDITED.png)
+
 ****User And Machine Interaction****
 
 **Motion**

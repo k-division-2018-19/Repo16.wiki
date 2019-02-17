@@ -17,7 +17,7 @@ Design a Mechanical gaming machine which is entertaining , easy to assemble, and
 Functions|Input|Output
 -|-|-
 Motion|Electrical Energy|Laser
-Sensing|Info|Response from machine
+Sensing|Laser|The target must produce alarm and have a count of score
 Notification|Gaming process|Exciting Entertainment
 Display|Data|No: of points scored
 

@@ -1,13 +1,13 @@
 **PROBLEM DEFINITION VERSION:**
 
-Design a Mechanical gaming machine which is entertaining , easy to assemble, and suitable for children play with user friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end of the game, and even when the target is hit by the laser, by buzzer or other alarms. It should be able to take Signals which is fed by electrical pulses. Machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
+Design a Mechanical gaming machine which is entertaining, easy to assemble, and suitable for children to play with user -friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end of the game, and even when the target is hit by the laser, by buzzer or other alarms. It should be able to take Signals which is fed by electrical pulses. The Machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
 
 **FUNCTIONS:**
 
 1. The machine should support single and multiplayer gaming.
 2. The machine should have a display panel.
 3. It should be able to notify the start and end of the game by a buzzer or other alarms.
-4. The machine must be able to take Signals which is fed by electrical pluses.
+4. The machine must be able to take Signals which is fed by electrical pulses.
 5. Target should produce sound when it is hit by the laser(Machine).
 6. The machine should be capable of producing a laser in order to hit the target.
 7. The Machine should be capable to give the score at the end of the game.

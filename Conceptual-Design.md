@@ -82,4 +82,8 @@ sensing|photo diodes|IR sensors|US sensors|photovoltaic cells
 Notification|Buzzer|vibration|Lights|Notification sounds
 Display|Audio|LED displays|Matrix display|Digitally
 
+**Concept 1:**
+
+![1..](https://i.postimg.cc/7h6ZGrm7/52828560-45549980-30ef-11e9-9152-0f8af1ade390.jpg)
+
 

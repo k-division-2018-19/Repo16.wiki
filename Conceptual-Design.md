@@ -39,17 +39,20 @@ Aim the targets|Should produce laser and should move in the desired direction wi
 
 
 **Sensing**
+
 user|system function
 -|-
 Shoot the laser|Sense light,Buzzer sound
 
 
 **Notification**
+
 user|system function
 -|-
 Hit as many as targets possible|count score
 
 **Display**
+
 user|system function
 -|-
 --|Display the score

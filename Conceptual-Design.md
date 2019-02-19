@@ -88,7 +88,7 @@ Display|Audio|LED displays|Matrix display|Digitally
 
 **Concept 1:**
 
-![1..](https://i.postimg.cc/7h6ZGrm7/52828560-45549980-30ef-11e9-9152-0f8af1ade390.jpg)
+![ ](https://i.postimg.cc/6qwGsm57/IMG-20190219-145003.jpg)
 
 
 **Concept 2:**

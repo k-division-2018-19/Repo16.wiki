@@ -60,14 +60,16 @@ user|system function
 
 
 
-******Functional Tree******
+******FUNCTIONAL TREE******
 
 ![ ](https://i.postimg.cc/PxRMTKZd/expo.jpg)
 
 
 
 
+******GLASS BOX******
 
+![ ](https://i.postimg.cc/L4NLLx0D/gbox.png)
 
 
 

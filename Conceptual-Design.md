@@ -38,6 +38,24 @@ Provide external supply|Start the game with notifications and guidelines
 Aim the targets|Should produce laser and should move in the desired direction with a particular speed
 
 
+**Sensing**
+user|system function
+-|-
+Shoot the laser|Sense light,Buzzer sound
+
+
+**Notification**
+user|system function
+-|-
+Hit as many as targets possible|count score
+
+**Display**
+user|system function
+-|-
+--|Display the score
+
+
+
 
 
 

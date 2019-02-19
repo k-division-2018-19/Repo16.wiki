@@ -60,16 +60,14 @@ user|system function
 
 
 
-******FUNCTIONAL TREE******
+******Functional Tree******
 
 ![ ](https://i.postimg.cc/PxRMTKZd/expo.jpg)
 
 
 
 
-******GLASS BOX******
 
-![ ](https://i.postimg.cc/L4NLLx0D/gbox.png)
 
 
 
@@ -92,4 +90,12 @@ Display|Audio|LED displays|Matrix display|Digitally
 
 ![1..](https://i.postimg.cc/7h6ZGrm7/52828560-45549980-30ef-11e9-9152-0f8af1ade390.jpg)
 
+
+**Concept 2:**
+
+![2..](https://i.postimg.cc/qvJpGnx8/IMG-20190218-WA0051.jpg)
+
+**Concept 3:**
+
+![3..](https://i.postimg.cc/gjSz12DM/IMG-20190219-WA0004.jpg)
 

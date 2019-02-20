@@ -27,8 +27,11 @@ User-friendly|6|-|+|Datum|0
 Total|***|11|-21|0|10
 
 **Justification:**
+
 **Design 1:**
+
 Objective|Score|justification
+-|-|-
 Mechanical gaming|0|Same kind of Mechanical Gaming experience is observed as that of the Datum
 Entertaining|7|Controlling a Bot is much more exiting than simply aiming and shooting the target
 Suitable for children to play|10|The exciting feature of the machine usually attracts the children

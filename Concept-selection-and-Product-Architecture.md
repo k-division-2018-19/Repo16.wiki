@@ -5,7 +5,7 @@
 3. Suitable for children to play.
 4. User-friendly
 
-**Weightage For Objectives**
+**Weightage For Objectives:**
 
 Objectives|Weights
 -|-
@@ -13,3 +13,14 @@ Mechanical gaming|8
 Entertaining|7
 Suitable for children to play|5
 User-friendly|6
+
+**Pugh Chart**
+
+Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|Design 5
+-|-|-|-|-|-|-
+Mechanical gaming|8|||||
+Entertaining|7|||||
+Suitable for children to play|5|||||
+User-friendly|6|||||
+
+

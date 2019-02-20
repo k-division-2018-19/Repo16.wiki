@@ -16,11 +16,11 @@ User-friendly|6
 
 **Pugh Chart**
 
-Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|Design 5
--|-|-|-|-|-|-
-Mechanical gaming|8|||||
-Entertaining|7|||||
-Suitable for children to play|5|||||
-User-friendly|6|||||
+Objectives|Weightage|Design 1|Design 2|Design 4|Design 4
+-|-|-|-|-|-
+Mechanical gaming|8|0|-|Datum|+
+Entertaining|7|+|--|Datum|+
+Suitable for children to play|5|++|-|Datum|++
+User-friendly|6|-|+|Datum|0
 
 

@@ -97,13 +97,11 @@ Display|Audio|LED displays|Matrix display|Digitally
 
 ![2..](https://i.postimg.cc/qvJpGnx8/IMG-20190218-WA0051.jpg)
 
+
+
 **Concept 3:**
-
-![3..](https://i.postimg.cc/gjSz12DM/IMG-20190219-WA0004.jpg)
-
-**Concept 4:**
 
 ![4..](https://i.postimg.cc/yNrNNzbg/52828560-45549980-30ef-11e9-9152-0f8af1ade390.jpg)
 
-Concept 5:
+Concept 4:
 ![ ](https://i.postimg.cc/jjdHc1TW/IMG-20190219-152742.jpg)

@@ -35,7 +35,7 @@ Objective|Score|justification
 Mechanical gaming|0|Same kind of Mechanical Gaming experience is observed as that of the Datum
 Entertaining|7|Controlling a Bot is much more exciting than simply aiming and shooting the target
 Suitable for children to play|10|The exciting feature of the machine usually attracts the children
-User-friendly|0|This design has got same user-friendly experience as that of the reference design
+User-friendly|0|This design has got the same user-friendly experience as that of the reference design
 
 **Design 2:**
 
@@ -52,8 +52,8 @@ Objective|Score|justification
 -|-|-
 Mechanical gaming|8|The entire Bot can be controlled Mechanically by  the user, when compared with the reference design
 Entertaining|7|Moving the Bot in order to aim the targets is quite entertaining
-Suitable for children to play|0|In This field both have same limitation of assembling the setup
-User-friendly|0|It has got same user-friendly experience as that of the reference design
+Suitable for children to play|0|In This field, both have the same limitation of assembling the setup
+User-friendly|0|It has got the same user-friendly experience as that of the reference design
 
 
 

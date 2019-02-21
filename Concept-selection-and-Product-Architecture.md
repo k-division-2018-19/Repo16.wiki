@@ -33,9 +33,21 @@ Total|***|11|-21|0|10
 Objective|Score|justification
 -|-|-
 Mechanical gaming|0|Same kind of Mechanical Gaming experience is observed as that of the Datum
-Entertaining|7|Controlling a Bot is much more exiting than simply aiming and shooting the target
+Entertaining|7|Controlling a Bot is much more exciting than simply aiming and shooting the target
 Suitable for children to play|10|The exciting feature of the machine usually attracts the children
 User-friendly|-6|Since more parts are involved in setting the game, it is less user friendly than the Datum
+
+**Design 2:**
+
+Objective|Score|justification
+-|-|-
+Mechanical gaming|-8| No movement of targets is involved when compared to the reference design
+Entertaining|-14|Hardly any movement of the machine is found, so it's kind of boring
+Suitable for children to play|-5|It is more like the old game, where children tend to get bored
+User-friendly|6|Since the setup is easy to assemble when compared to the reference design, it is more user-friendly
+
+
+
 
 
 

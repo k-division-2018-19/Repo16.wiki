@@ -16,15 +16,15 @@ User-friendly|6
 
 **Pugh Chart:**
 
-Objectives|Weightage|Design 1|Design 2|Design 4|Design 4
+Objectives|Weightage|Design 1|Design 2|Design 3|Design 4
 -|-|-|-|-|-
 Mechanical gaming|8|0|-|Datum|+
 Entertaining|7|+|--|Datum|+
-Suitable for children to play|5|++|-|Datum|++
-User-friendly|6|-|+|Datum|0
+Suitable for children to play|5|++|-|Datum|0
+User-friendly|6|0|+|Datum|0
 +ve Score|***|17|6|0|15
--ve Score|***|6|27|0|5
-Total|***|11|-21|0|10
+-ve Score|***|0|27|0|0
+Total|***|17|-21|0|15
 
 **Justification:**
 
@@ -35,7 +35,7 @@ Objective|Score|justification
 Mechanical gaming|0|Same kind of Mechanical Gaming experience is observed as that of the Datum
 Entertaining|7|Controlling a Bot is much more exciting than simply aiming and shooting the target
 Suitable for children to play|10|The exciting feature of the machine usually attracts the children
-User-friendly|-6|Since more parts are involved in setting the game, it is less user friendly than the Datum
+User-friendly|0|This design has got same user-friendly experience as that of the reference design
 
 **Design 2:**
 
@@ -45,6 +45,17 @@ Mechanical gaming|-8| No movement of targets is involved when compared to the re
 Entertaining|-14|Hardly any movement of the machine is found, so it's kind of boring
 Suitable for children to play|-5|It is more like the old game, where children tend to get bored
 User-friendly|6|Since the setup is easy to assemble when compared to the reference design, it is more user-friendly
+
+**Design 4:**
+
+Objective|Score|justification
+-|-|-
+Mechanical gaming|8|The entire Bot can be controlled Mechanically by  the user, when compared with the reference design
+Entertaining|7|Moving the Bot in order to aim the targets is quite entertaining
+Suitable for children to play|0|In This field both have same limitation of assembling the setup
+User-friendly|0|It has got same user-friendly experience as that of the reference design
+
+
 
 
 

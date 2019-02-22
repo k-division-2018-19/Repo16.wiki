@@ -24,7 +24,7 @@ Sl no:|Questions|Answers|Category
 9|Do you want any kind of notifications for the start and end of the game ?|Notification is preferred|F
 10|What kind of gaming would you prefer?|manual gaming|O
 11|What should be the weight of the machine?|3-4 kg|C
-12|How should be the construction of the machine?|Rigid and easy to assembly|O
+12|How should be the construction of the machine?|Rugged in nature|O
 13|How do you want to feed the input?|Signals should be fed by electrical pulses, visually, sound|F
 14|What are the specifications needed for the machine?|Machine should be movable with desired speed and should produce laser to hit the target.|F
 15|Any type of notification needed when the target is achieved?|Target should produce sound when it is hit by the laser(Machine) and should be capable to give score at the end of game|F
@@ -35,31 +35,31 @@ Sl no:|Questions|Answers|Category
 **1.1- OBJECTIVES:**
 
 1. The machine should be user-friendly.
-2. The Machine must be entertaining & easy to assemble.
+2. The Machine must be entertaining.
 3. The Machine must be portable.
 4. The Machine should be suitable for children to play in.
 5. The Machine should be able to play manual Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
 
-Goals|User Friendly|Portable|Suitable for children play|Entertaining & easy to assemble|manual gaming|Total
+Goals|User Friendly|Portable|Suitable for children play|Entertaining|manual gaming|Total
 -|-|-|-|-|-|-
 User friendly|***|1|0|0|0|1
 portable|0|***|0|0|0|0
 Suitable for children play|1|1|***|0|0|2
-Entertaining & easy to assemble|1|1|1|***|0|3
+Entertaining |1|1|1|***|0|3
 manual gaming|1|1|1|1|***|4
 
 **Rank of objectives in decreasing order:-**
 
 1.	manual gaming.
-2.	Entertaining & easy to assemble.
+2.	Entertaining .
 3.	Suitable for children to play.
 4.	User-friendly.
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a manual gaming machine which is entertaining, easy to assemble, and suitable for children to play with user- friendly interface.
+Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface.
 
 **IDENTIFY CONSTRAINTS**
 
@@ -70,7 +70,7 @@ Design a manual gaming machine which is entertaining, easy to assemble, and suit
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a manual gaming machine which is entertaining, easy to assemble, and suitable for children to play with user- friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable form the age group of 7 years to 12 years.
+Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable form the age group of 7 years to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 
@@ -83,7 +83,7 @@ Design a manual gaming machine which is entertaining, easy to assemble, and suit
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a manual gaming machine which is entertaining, easy to assemble, and suitable for children to play with a user-friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end, and even when the target is hit by the laser, by buzzer or other alarms.The machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
+1.	Design a manual gaming machine which is entertaining, and suitable for children to play with a user-friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end, and even when the target is hit by the laser, by buzzer or other alarms.The machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
 
 
 

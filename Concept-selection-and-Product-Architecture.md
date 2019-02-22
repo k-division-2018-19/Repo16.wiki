@@ -86,6 +86,17 @@ Data interaction|✅
 Spatial interaction|✅
 
 
+****SUB SYSTEM 2****
+
+-- |sub system 1
+-|-
+Material interaction|❎
+Energy interaction|✅
+Data interaction|✅
+Spatial interaction|✅
+
+
+
 
 
 

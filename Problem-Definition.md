@@ -70,7 +70,7 @@ Design a manual gaming machine which is entertaining, and suitable for children 
 
 **PROBLEM DEFINITION VERSION 1.2:**
 
-Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable form the age group of 7 years to 12 years.
+Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface and it should be portable. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable form the age group of 7 years to 12 years.
 
 **ESTABLISHING FUNCTIONS:**
 
@@ -83,7 +83,7 @@ Design a manual gaming machine which is entertaining, and suitable for children 
 
 **PROBLEM DEFINITION VERSION 1.3:**
 
-1.	Design a manual gaming machine which is entertaining, and suitable for children to play with a user-friendly interface. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end, and even when the target is hit by the laser, by buzzer or other alarms.The machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
+1.	Design a manual gaming machine which is entertaining, and suitable for children to play with a user-friendly interface and it should be portable. The cost of the machine should not exceed more than Rs 4000 & it should not weigh more than 3-4 kg. The machine must be made suitable for the age group from 7 years to 12 years. The machine should support single and multiplayer gaming, it should have a display panel, should be able to notify the start and end, and even when the target is hit by the laser, by buzzer or other alarms.The machine should produce a laser to hit the target and also a feedback loop must be established to calculate the score.
 
 
 

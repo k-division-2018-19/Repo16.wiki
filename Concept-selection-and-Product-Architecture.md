@@ -61,14 +61,18 @@ User-friendly|0|It has got the same user-friendly experience as that of the refe
 
 ****List of sub-systems****
 
-1.MOVEMENT
+1.MOTION
+
 2.SENSING
 
 ****System Interaction Details Table****
 
 1.Material Interaction:
+
 2.Energy interaction:
+
 3.Data Interaction:
+
 4.Spatial Interaction:
 
 **SUB-SYSTEM 1:**

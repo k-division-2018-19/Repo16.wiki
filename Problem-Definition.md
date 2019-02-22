@@ -37,7 +37,7 @@ Sl no:|Questions|Answers|Category
 1. The machine should be user-friendly.
 2. The Machine must be entertaining.
 3. The Machine must be portable.
-4. The Machine should be suitable for children to play in.
+4. The Machine should be suitable for children of age group 7 to 12.
 5. The Machine should be able to play manual Games.
 
 **1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES:**
@@ -56,6 +56,7 @@ manual gaming|1|1|1|1|***|4
 2.	Entertaining .
 3.	Suitable for children to play.
 4.	User-friendly.
+5. portable
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 

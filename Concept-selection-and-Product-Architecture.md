@@ -103,3 +103,6 @@ Spatial interaction|✅
 There is no material transformation between sub-systems. There is electrical energy transformation and data interaction(when the bot aims at the target with the laser then the buzzer should sound and the score should we counted with the help of the commands by the aurdino) between sub-systems. There is a spatial interaction between the two sub-systems.
 
 
+****COMPONENT HIERARCHY****
+
+![Tree Representation](https://i.postimg.cc/XqD4NCmy/tree.png)

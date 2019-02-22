@@ -75,8 +75,15 @@ User-friendly|0|It has got the same user-friendly experience as that of the refe
 
 4.Spatial Interaction:
 
-**SUB-SYSTEM 1:**
 
+SUB SYSTEM 1
+
+-- |sub system 1
+-|-
+Material interaction|❎
+Energy interaction|✅
+Data interaction|✅
+Spatial interaction|✅
 
 
 

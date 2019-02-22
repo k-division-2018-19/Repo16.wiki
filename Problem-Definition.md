@@ -25,9 +25,8 @@ Sl no:|Questions|Answers|Category
 10|What kind of gaming would you prefer?|manual gaming|O
 11|What should be the weight of the machine?|3-4 kg|C
 12|How should be the construction of the machine?|Rugged in nature|O
-13|How do you want to feed the input?|Signals should be fed by electrical pulses, visually, sound|F
-14|What are the specifications needed for the machine?|Machine should be movable with desired speed and should produce laser to hit the target.|F
-15|Any type of notification needed when the target is achieved?|Target should produce sound when it is hit by the laser(Machine) and should be capable to give score at the end of game|F
+13|What are the specifications needed for the machine?|Machine should be movable with desired speed and should produce laser to hit the target.|F
+14|Any type of notification needed when the target is achieved?|Target should produce sound when it is hit by the laser(Machine) and should be capable to give score at the end of game|F
 
 
 
@@ -60,7 +59,7 @@ manual gaming|1|1|1|1|***|4
 
 **PROBLEM DEFINITION (Based on objective)1.1:**
 
-Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface.
+Design a manual gaming machine which is entertaining, and suitable for children to play with user- friendly interface and it should be portable.
 
 **IDENTIFY CONSTRAINTS**
 

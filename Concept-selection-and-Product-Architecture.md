@@ -85,6 +85,9 @@ Energy interaction|✅
 Data interaction|✅
 Spatial interaction|✅
 
+****EXPLANATION****
+
+There is no material transformation between sub-systems. There is electrical energy transformation and data interaction(the bot should move in a desired direction by the commands given to the aurdino by the programmer,by which it moves through gestures or by remote control in order to aim the target with laser) between sub-systems. There is a spatial interaction between sub-systems
 
 ****SUB SYSTEM 2****
 

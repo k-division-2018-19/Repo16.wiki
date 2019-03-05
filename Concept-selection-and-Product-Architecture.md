@@ -39,7 +39,7 @@ Manual gaming|0|Same kind of Manual Gaming experience is observed as that of the
 Entertaining|7|Controlling a Bot is much more exciting than simply to aim and shoot the target
 Suitable for children to play|10|The exciting feature of the machine usually attracts the children
 User-friendly|0|This design has got the same user-friendly experience as that of the reference design
-Portable|0|This has got same portability as that the reference design
+Portable|0|This has got the same portability as that the reference design
 
 **Design 2:**
 
@@ -49,7 +49,7 @@ Manual gaming|-8| There is no movement of targets involved when compared to the 
 Entertaining|-14|There is hardly any movement in the machine, so it is kind of boring
 Suitable for children to play|-5|It is more like the old game, where children will get bored 
 User-friendly|6|Since the setup is easy to assemble when compared to the reference design, it is more user-friendly
-Portable|0|This has got same portability as that the reference design
+Portable|0|This has got the same portability as that the reference design
 
 **Design 4:**
 
@@ -59,7 +59,7 @@ Manual gaming|8|The entire Bot can be controlled Manually by  the user, when com
 Entertaining|7|Moving the Bot in order to aim the targets is quite entertaining
 Suitable for children to play|0|In this field, both have the same limitation of assembling the setup
 User-friendly|0|It has got the same user-friendly experience as that of the reference design
-Portable|0|This has got same portability as that the reference design
+Portable|0|This has got the same portability as that the reference design
 
 
 
@@ -93,7 +93,7 @@ Spatial interaction|✅
 
 ****EXPLANATION****
 
-There is no material transformation between sub-systems. There is electrical energy transformation and data interaction(the bot should move in a desired direction by the commands given to the aurdino by the programmer,by which it moves through gestures or by remote control in order to aim the target with laser) between sub-systems. There is a spatial interaction between sub-systems
+There is no material transformation between sub-systems. There are electrical energy transformation and data interaction(the bot should move in the desired direction by the commands given to the aurdino by the programmer, by which it moves through gestures or by remote control in order to aim the target with the laser) between sub-systems. There is a spatial interaction between sub-systems
 
 ****SUB SYSTEM 2****
 
@@ -106,7 +106,7 @@ Spatial interaction|✅
 
 ****EXPLANATION****
 
-There is no material transformation between sub-systems. There is electrical energy transformation and data interaction(when the bot aims at the target with the laser then the buzzer should sound and the score should we counted with the help of the commands by the aurdino) between sub-systems. There is a spatial interaction between the two sub-systems.
+There is no material transformation between sub-systems. There are electrical energy transformation and data interaction(when the bot aims at the target with the laser then the buzzer should sound and the score should we counted with the help of the commands by the aurdino) between sub-systems. There is a spatial interaction between the two sub-systems.
 
 
 ****COMPONENT HIERARCHY****

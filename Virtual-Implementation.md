@@ -14,6 +14,12 @@
 
 ![Circuit Diagram](https://i.postimg.cc/9MCjrLs8/movement.jpg)
 
+
+****FLOW CHART****
+
+![  ](https://i.postimg.cc/YC8W0P40/IMG-20190318-WA0008.jpg)
+
+
 ****SUB SYSTEM 2****
 
 **SENSING**

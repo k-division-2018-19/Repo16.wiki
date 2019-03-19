@@ -15,4 +15,10 @@
 ![Circuit Diagram](https://i.postimg.cc/9MCjrLs8/movement.jpg)
 
 ****SUB SYSTEM 2****
+
 **SENSING**
+
+
+********Circuit Diagram********
+
+![  ](https://i.postimg.cc/FKJj7Z0L/sensing.png)

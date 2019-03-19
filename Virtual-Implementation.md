@@ -28,3 +28,8 @@
 ********Circuit Diagram********
 
 ![  ](https://i.postimg.cc/FKJj7Z0L/sensing.png)
+
+****Flow Chart****
+
+![ ](https://i.postimg.cc/652jddVB/IMG-20190318-WA0007.jpg)
+

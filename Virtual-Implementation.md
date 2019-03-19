@@ -1,0 +1,18 @@
+****SUB SYSTEM 1****
+
+**MOTION**
+
+******3D Model******
+
+
+![  ](https://i.postimg.cc/43wfGCS4/ALL-VIEWS-001.png)
+
+![  ](https://i.postimg.cc/6pvcFtTR/FINAL-001.png)
+
+******Circuit Diagram******
+
+
+![Circuit Diagram](https://i.postimg.cc/9MCjrLs8/movement.jpg)
+
+****SUB SYSTEM 2****
+**SENSING**

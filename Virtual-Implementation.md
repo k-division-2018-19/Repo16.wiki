@@ -24,6 +24,10 @@
 
 **SENSING**
 
+***3D MODEL***
+
+![ ](https://i.postimg.cc/R0XkYHMs/Screenshot-11.jpg)
+
 
 ********Circuit Diagram********
 
@@ -32,4 +36,17 @@
 ****Flow Chart****
 
 ![ ](https://i.postimg.cc/652jddVB/IMG-20190318-WA0007.jpg)
+  
+****BILL OF MATERIALS****
+
+COMPONENT|QUANTITY|PRICE
+
+-|-|-
+
+Arduino mega 2560|1|950
+Arduino Cable|1|50
+Servo motor|4|600
+Relay|2|280
+Wire|1|50
+Female to Female wire|5|15
 

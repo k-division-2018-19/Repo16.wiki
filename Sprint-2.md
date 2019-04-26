@@ -24,6 +24,79 @@ The sprint 2 is also designed on the picture developed from CAD. In this sub_sys
 
 
 **program**
+#include<Wire.h>        
+#include <LiquidCrystal_I2C.h>
+
+LiquidCrystal_I2C lcd(0x27, 16, 2);
+unsigned long myDesiredTime;
+unsigned long startTime,stopTime;
+int count=0;
+bool ldr;
+
+
+
+void setup()
+{
+  // initialize the LCD
+  lcd.begin();
+  
+  lcd.backlight();
+  lcd.clear();
+  lcd.print("Time Bound ");
+   lcd.setCursor (0,1); // go to start of 2nd line
+    lcd.print("3 minutes");
+  
+  pinMode(3,INPUT); //ldr pin
+  Serial.begin(9600);
+
+  myDesiredTime=3*60*1000;
+
+  startTime=0;
+  
+  stopTime=0;
+ 
+}
+
+void loop()
+{
+   ldr=digitalRead(3);
+   Serial.print(ldr);
+  if(stopTime-startTime<=myDesiredTime)
+  {if(ldr==LOW)
+  {
+    stopTime=millis();
+    count++;
+    lcd.clear();
+    lcd.setCursor(0,0);
+    lcd.print("LASER STRIKE!!!!!");
+    Serial.println(ldr);
+    lcd.setCursor (0,1); // go to start of 2nd line
+    lcd.print("Score :");
+    lcd.print(count);
+    delay(1000);
+   
+  }
+  }
+
+  else
+  {
+    lcd.clear();
+    lcd.setCursor(0,0);
+    lcd.print("LASER STRIKE!!!!!");
+    lcd.setCursor (0,1); // go to start of 2nd line
+    lcd.print("Time Over!!!!!");
+  }
+  
+  delay(1000);
+  /*else
+  {
+    lcd.print("LASER STRIKE!!!!!!");
+    lcd.setCursor (0,1); // go to start of 2nd line
+    lcd.print(count);
+    delay(5000);
+  }
+  */
+}
 
 
 

@@ -21,6 +21,112 @@ The movement of the bot was designed according to the picture in CAD. Bluetooth 
 
 
 **program**
+  const int pinLaser = 11;
+void setup() {
+  // put your setup code here, to run once:
+ 
+  pinMode(7,OUTPUT);
+  pinMode(8,OUTPUT);
+  pinMode(9,OUTPUT);
+  pinMode(10,OUTPUT);
+  pinMode(6,OUTPUT);
+  pinMode(5,OUTPUT);
+
+  pinMode(pinLaser, OUTPUT); // set the laser pin to output mode
+  
+   
+  Serial.begin(9600);
+  
+}
+
+void loop()
+{
+  // put your main code here, to run repeatedly:
+  char data;
+ data=Serial.read();
+ 
+ if(data=='1')  //fwd
+ {
+    digitalWrite(7,LOW);
+    digitalWrite(8,HIGH);
+    digitalWrite(9,HIGH);
+    digitalWrite(10,LOW);
+ }
+
+
+  if(data=='2')  //back
+ {
+    digitalWrite(7,HIGH);
+    digitalWrite(8,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,HIGH);
+ }
+
+
+  if(data=='3')  //left
+ {
+    digitalWrite(7,LOW);
+    digitalWrite(8,HIGH);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+ }
+
+
+
+  if(data=='4')  //right
+ {
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(9,HIGH);
+    digitalWrite(10,LOW);
+ }
+
+
+  if(data=='5')  //stop
+ {
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+    digitalWrite(6,LOW);
+    digitalWrite(5,LOW);
+ }
+
+
+ if(data=='6')  //shoot laser 
+ {
+  digitalWrite(pinLaser, HIGH);
+
+  delay(3000);
+  digitalWrite(pinLaser,LOW);
+ 
+  }  
+
+  
+  if(data=='7')  //laser up
+ {
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+    
+ }
+
+   
+  if(data=='8')  //laser down
+ {
+    digitalWrite(6,LOW);
+    digitalWrite(5,HIGH);
+    digitalWrite(7,LOW);
+    digitalWrite(8,LOW);
+    digitalWrite(9,LOW);
+    digitalWrite(10,LOW);
+    
+ }
+ 
+}
 
 
 **Sub-system image**

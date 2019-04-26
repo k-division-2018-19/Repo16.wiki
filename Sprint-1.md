@@ -11,7 +11,7 @@
 **Fabrication plan**
 The sprint 1 has the fuction of controlling the bot by using andriod app and bluetooth with the help of the code 
 
-**interaction aspect details**
+**Interaction aspect details**
 The movement of the bot was designed according to the picture in CAD. Bluetooth controlled bot is controlled by using an android mobile phone. Here android phone is used as a transmitting device and Bluetooth module placed in bot is used as a receiver. Android phone will transmit command using its inbuilt Bluetooth to the bot so that it can move in the required direction like moving forward, reverse, left, right and stop. This bot has 2 DC motors at its front and rear side. Front side motor is used for giving direction to bot means turning left or right. The rear side motor is used for driving the car in the forward and backward direction. A Bluetooth module is used to receive the command from android phone and Arduino UNO is used for controlling the whole system. A motor driver is connected to Arduino to run the bot.Motar drivers input pins are connected to arduinos digital pin number respectively. Here we have used 2 DC motors to drive the bot in which one motor is connected in output pin of motor driver and another motor is connected .  A 6 volt Battery is also used to power the motor driver for driving motors. Bluetooth module’s rx and tx pins are directly connected at tx and rx of Arduino. And vcc and ground pin of Bluetooth module is connected at +5 volt and gnd of Arduino. And a 9 volt battery is used for power the circuit at Arduino’s Vin pin
 
 

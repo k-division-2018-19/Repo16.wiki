@@ -28,3 +28,5 @@ The sprint 2 is also designed on the picture developed from CAD. In this sub_sys
 
 
 **Sub-System image**
+ 
+![IMG-20190419-WA0012](https://user-images.githubusercontent.com/47154069/56788104-21fb4880-681c-11e9-939d-b1587554b67b.jpg)

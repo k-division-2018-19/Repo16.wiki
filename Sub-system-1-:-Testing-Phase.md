@@ -11,3 +11,5 @@ stop|press stop button|Bot should stop|Bot stops|Pass
 Laser Up|Press Laser up button|Laser should up as screw rotates|laser moves up|pass
 Laser down|Press Laser down button|Laser should down as screw rotates|laser moves down|pass
 Shoot|Press shoot button|laser emitting module should emit laser|laser emitting module emits laser|Pass
+
+**Result:Working**
